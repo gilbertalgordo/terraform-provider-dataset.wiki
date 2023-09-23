@@ -4,3 +4,6 @@ https://gist.github.com/gilbertalgordo
 
 [![CodeQL](https://github.com/gilbertalgordo/terraform-provider-dataset/actions/workflows/github-code-scanning/codeql/badge.svg)](https://github.com/gilbertalgordo/terraform-provider-dataset/actions/workflows/github-code-scanning/codeql)
 
+[![CodeQL](https://github.com/gilbertalgordo/terraform-provider-dataset/actions/workflows/codeql.yml/badge.svg)](https://github.com/gilbertalgordo/terraform-provider-dataset/actions/workflows/codeql.yml)
+
+
