@@ -1,0 +1,6 @@
+Welcome to the terraform-provider-dataset wiki!
+
+https://gist.github.com/gilbertalgordo
+
+[![CodeQL](https://github.com/gilbertalgordo/terraform-provider-dataset/actions/workflows/github-code-scanning/codeql/badge.svg)](https://github.com/gilbertalgordo/terraform-provider-dataset/actions/workflows/github-code-scanning/codeql)
+
